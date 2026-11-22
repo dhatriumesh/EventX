@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Event X</title>
+  <meta name="description" content="Event X: event planning, resources, registration, QR tickets, check-in and vendor management">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="root"></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <!-- libraries (kept in the project, no outside downloads) -->
+  <script src="js/vendor/supabase.js"></script>   <!-- Supabase client: logins + database -->
+  <script src="js/vendor/qrcode.js"></script>     <!-- makes QR codes -->
+  <script src="js/vendor/jsQR.js"></script>       <!-- reads QR codes from the camera -->
+
+  <!-- Event X -->
+  <script src="js/config.js"></script>
+  <script src="js/schema.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/m2-tickets.js"></script>
+  <script src="js/m2-attendees.js"></script>
+  <script src="js/m2-vendors.js"></script>
+  <script src="js/m2-tests.js"></script>
+  <script src="js/m3m4.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
